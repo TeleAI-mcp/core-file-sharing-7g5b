@@ -1,2 +1,3 @@
-# core-file-sharing-7g5b
-Automated issue comment bot repository
+# Core File Sharing 7G5B
+
+Automated issue comment bot repository.
